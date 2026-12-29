@@ -1,2 +1,2 @@
-# -
+# PECT_processes_and_equipment_of_chemical_technology
 Калькулятор для быстрых стандартных расчетов
