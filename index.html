@@ -503,52 +503,6 @@
         </div>
     </section>
 
-    <!-- Информация и регистрация Service Worker (sw.js) для офлайн-работы на GitHub Pages -->
-    <div class="card">
-        <h2>Офлайн-кэш (sw.js)</h2>
-        <p class="desc">
-            Чтобы ярлык GitHub Pages открывался без интернета, положите рядом с этим файлом (желательно переименовав его в <code>index.html</code>) скрипт <code>sw.js</code>.
-        </p>
-        <pre style="margin: 10px 0 0; padding: 12px; border-radius: 8px; border: 1px solid var(--border-table); background-color: var(--input-bg); color: var(--input-text); font-size: 12.5px; line-height: 1.45; overflow-x: auto;"><code>const CACHE_NAME = 'eng-calc-v1';
-const ASSETS = [
-  './',
-  './index.html',
-  './manifest.webmanifest',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-512-maskable.png'
-];
-
-self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)));
-  self.skipWaiting();
-});
-
-self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
-    )
-  );
-  self.clients.claim();
-});
-
-self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET') return;
-  event.respondWith(
-    caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request).then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-        return response;
-      });
-    })
-  );
-});</code></pre>
-    </div>
-
-
     <script>
         function switchPage(pageId) {
             document.querySelectorAll('.page-section').forEach(sec => {
