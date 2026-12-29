@@ -6,13 +6,13 @@
 1) Android (на примере chrome)
 - Перейти по ссылке выше
 - Нажать на три точки в верхнем правом углу
-<img width="200" height="2640" alt="андроид скрин 1" src="https://github.com/user-attachments/assets/62bc527b-f815-42f0-b8dd-e3dfd75c7f2a" />
+<img width="304" height="736" alt="андроид скрин 1" src="https://github.com/user-attachments/assets/62bc527b-f815-42f0-b8dd-e3dfd75c7f2a" />
 
 - Нажать на "Установить и создать ярлык"
-<img width="1216" height="2640" alt="андроид скрин 2" src="https://github.com/user-attachments/assets/c3fb443e-bf98-44ce-99ab-998b8768cb70" />
+<img width="304" height="736" alt="андроид скрин 2" src="https://github.com/user-attachments/assets/c3fb443e-bf98-44ce-99ab-998b8768cb70" />
 
 - Кнопка "Установить" создает приложение, "Создать ярлык" соответственно делает ярлык, который перекидывает на сайт
-<img width="1216" height="2640" alt="андроид скрин 3" src="https://github.com/user-attachments/assets/4deba7df-4b61-4dca-895e-d1262a17ab54" />
+<img width="304" height="736" alt="андроид скрин 3" src="https://github.com/user-attachments/assets/4deba7df-4b61-4dca-895e-d1262a17ab54" />
 
 2) IOS (Safari)
 - Открыть сайт именно через браузер Safari
