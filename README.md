@@ -17,9 +17,9 @@
 2) IOS (Safari)
 - Открыть сайт именно через браузер Safari
 - Нажать на три точки в верхнем правом углу
-- <img width="590" height="1280" alt="айос скрин 1" src="https://github.com/user-attachments/assets/b838df13-c8ce-43e3-b8b9-7afe1c876555" />
+- <img width="304" height="720" alt="айос скрин 1" src="https://github.com/user-attachments/assets/b838df13-c8ce-43e3-b8b9-7afe1c876555" />
 
 - Нажать на "Поделиться"
-<img width="590" height="1280" alt="айос скрин 2" src="https://github.com/user-attachments/assets/d1519a20-e300-4b76-a435-101b0b7e50b1" />
+<img width="304" height="720" alt="айос скрин 2" src="https://github.com/user-attachments/assets/d1519a20-e300-4b76-a435-101b0b7e50b1" />
 
 - Выбрать «На экран „Домой“»
